@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Search Out the Land — A cinematic documentary by Len Pearl." />
+  <title>Search Out the Land</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="page-transition" id="pageTransition" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="main-nav" id="mainNav" aria-label="Primary">
+    <a href="#home" class="nav-logo">Search Out the Land</a>
+
+    <button
+      class="nav-toggle"
+      id="navToggle"
+      aria-label="Toggle navigation"
+      aria-expanded="false"
+      aria-controls="navLinks"
+    >
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About the Film</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#screenings">Screenings</a></li>
+      <li><a href="#media">Media</a></li>
+      <li><a href="#extras">Extras</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============================================================
+       HERO — Scuba video + cinematic title
+       ============================================================ -->
+  <header class="hero" id="home">
+    <div class="video-bg">
+      <iframe
+        class="video-bg-iframe"
+        src="https://player.vimeo.com/video/460813661?background=1&autoplay=1&loop=1&muted=1&autopause=0&controls=0&quality=1080p"
+        title="Search Out the Land — Hero Background"
+        frameborder="0"
+        allow="autoplay; fullscreen; picture-in-picture"
+        allowfullscreen
+        aria-hidden="true"
+      ></iframe>
+    </div>
+
+    <div class="video-overlay" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <span class="hero-kicker">A Documentary Film by Len Pearl</span>
+      <h1 class="hero-title">Search Out<br />the Land</h1>
+      <p class="hero-tagline">
+        The greatest journey begins with a broken heart.
+      </p>
+      <a href="journey.html" class="hero-cta" aria-label="Enter the Journey">
+        Enter the Journey
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       ABOUT THE FILM
+       ============================================================ -->
+  <section class="content-section is-hidden" id="about">
+    <div class="section-inner">
+      <span class="section-label">About the Film</span>
+      <h2 class="section-heading">Synopsis</h2>
+
+      <div class="about-grid">
+        <div class="about-poster-wrap">
+          <img
+            class="poster-img"
+            src="poster.jpg"
+            alt="Search Out the Land — Official Poster"
+            onerror="this.onerror=null;this.src='POSTER/SearchOutTheLand_27x40_LoRes.jpg';"
+          />
+        </div>
+
+        <div class="about-body">
+          <p>
+            When filmmaker Len Pearl suffers a devastating tragedy, he embarks
+            on a deeply personal journey to heal. But what begins as a search
+            for meaning becomes an epic odyssey across Canada and Europe,
+            unearthing a hidden chapter of history&mdash;the overlooked story
+            of the Jewish community of Canada and its vital role in shaping a
+            nation. Search Out the Land is a cinematic documentary filmed
+            across sweeping landscapes and storm-tossed seas&mdash;from the
+            remote, rugged Canadian wilderness to the depths of the ocean
+            floor and vaults long sealed by time. It&rsquo;s a quest for lost
+            artifacts, buried truths, and a history locked away for more than
+            250 years.
+          </p>
+          <p>
+            Through breathtaking visuals, immersive re-enactments, and
+            relentless investigation, the series brings to life a forgotten
+            past&mdash;the legacy of the Jewish community of Canada&mdash;that
+            continues to shape the country today.
+          </p>
+          <p>
+            As Len walks in the footsteps of the early Jewish Canadian
+            pioneers, he uncovers so much more than a long-buried history and
+            is forced to confront his own personal grief. Past and present
+            collide in a story of perseverance and belonging. Search Out the
+            Land is a revelation of identity, a reckoning with nationhood, and
+            a haunting reminder of the cost of forgetting.
+          </p>
+          <p>
+            And it all begins, as the most powerful journeys often do, with a
+            broken heart.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TEAM — full bios in order: Len, James, Bernie, Peter, Aaron
+                + Ben & JR placeholders
+       ============================================================ -->
+  <section class="content-section content-section--alt is-hidden" id="team">
+    <div class="section-inner">
+      <span class="section-label">Team</span>
+      <h2 class="section-heading">The Crew</h2>
+
+      <!-- 1. Len Pearl — Director -->
+      <article class="bio-inner">
+        <div class="bio-photo-wrap">
+          <img
+            class="bio-img"
+            src="len-photo.jpg"
+            alt="Len Pearl — Director"
+            onerror="this.onerror=null;this.src='LenPearl/621171075_10166193526625681_2234493630100966717_n.jpg';"
+          />
+          <p class="bio-photo-caption">Len Pearl</p>
+          <p class="bio-photo-role">Director</p>
+        </div>
+
+        <div class="bio-text">
+          <p>
+            Len Pearl is the child of a Holocaust survivor and an
+            award-winning filmmaker based in Toronto. He has directed and
+            produced over 60 short educational films addressing racism,
+            prejudice, and bigotry for the nonprofit organization FAST through
+            its Voices Into Action program.
+          </p>
+          <p>
+            He produced the award-winning documentary Garbage! The Revolution
+            Starts at Home, which aired on Sundance Channel, Netflix, and TVO,
+            and screened at major international festivals, including Hot Docs.
+          </p>
+          <p>
+            Pearl also directed and produced both the French- and
+            English-language versions of the documentary MS St. Louis for the
+            Government of Canada. The film was screened at the Canadian Museum
+            of Immigration at Pier 21 during the unveiling of The Wheel of
+            Conscience, designed by world-renowned architect Daniel Libeskind.
+          </p>
+          <p>
+            He co-directed and produced the award-winning feature film The
+            Doctors Case, which won more than a dozen international festival
+            awards and was ranked by ScreenRant as the &ldquo;5th Best Stephen
+            King Adaptation According to IMDb.&rdquo;
+          </p>
+          <p>
+            Most recently, Pearl directed and produced Search Out the Land, a
+            documentary exploring the history and resilience of the Jewish
+            community in Canada. He is currently developing a documentary
+            series about space, a feature-length film on the untold story of
+            the Titanic, and is in production on a documentary examining the
+            forgotten Canadian basketball builders titled The Frozen Hardwood,
+            as well as a film on the rise of antisemitism in Canada.
+          </p>
+        </div>
+      </article>
+
+      <hr class="bio-divider" aria-hidden="true" />
+
+      <!-- 2. James Douglas — Producer
+           NOTE: JAMES DOUGLAS.jpg is on disk but needs to be cropped to
+           remove the menu in the background before being displayed. Once
+           the cropped file replaces it, swap this placeholder for:
+           <img class="bio-img" src="JAMES%20DOUGLAS.jpg" alt="James Douglas — Producer" /> -->
+      <article class="bio-inner">
+        <div class="bio-photo-wrap">
+          <div class="bio-photo-placeholder" aria-hidden="true">Photo arriving</div>
+          <p class="bio-photo-caption">James Douglas</p>
+          <p class="bio-photo-role">Producer</p>
+        </div>
+
+        <div class="bio-text">
+          <p>
+            James received acting training at the American Academy of Dramatic
+            Arts in New York. In 2004, he completed an internship with renowned
+            avant-garde theatre director Charles Marowitz during a historic
+            production of V&aacute;clav Havel&rsquo;s Pokou&scaron;en&iacute; at
+            the National Theatre of the Czech Republic.
+          </p>
+          <p>
+            He wrote, produced, and directed the documentary short The Tulip
+            and the Maple Leaf, celebrating the enduring post&ndash;World War II
+            friendship between Canada and the Netherlands. He later produced
+            Wilds to Riches, a broadcast documentary about British
+            Columbia&rsquo;s past and present gold rushes, presented by CBC
+            Television and nominated for a Leo Award for Best Documentary
+            Screenplay.
+          </p>
+          <p>
+            Since 2012, James has also acted in several short films, including
+            Defenseless, Pigboy, Through Blood Like Ice, and Stalking. In 2017,
+            he wrote, produced, and directed his first feature film, The
+            Doctor&rsquo;s Case, which received numerous international festival
+            awards and was reported by ScreenRant as the &ldquo;5th Best
+            Stephen King adaptation according to IMDb.&rdquo; He also directed
+            the romantic comedy Great North Christmas and served as executive
+            producer on the science fiction short film Conquest.
+          </p>
+        </div>
+      </article>
+
+      <hr class="bio-divider" aria-hidden="true" />
+
+      <!-- 3. Bernie Farber — Consulting Producer -->
+      <article class="bio-inner">
+        <div class="bio-photo-wrap">
+          <img class="bio-img" src="BERNIE%20FARBER.jpg" alt="Bernie Farber — Consulting Producer" />
+          <p class="bio-photo-caption">Bernie Farber</p>
+          <p class="bio-photo-role">Consulting Producer</p>
+        </div>
+
+        <div class="bio-text">
+          <p>
+            Bernie is one of Canada&rsquo;s most respected Jewish and human
+            rights leaders, with more than three decades of experience leading
+            national organizations, including as CEO of the Canadian Jewish
+            Congress. He produced two anti-racist educational films
+            &ldquo;Who Is Peter Iswolsky&rdquo; and &ldquo;Choose Your
+            Voice.&rdquo; Both are still used widely in schools today. He is a
+            civilian member of the Ontario Association of Chiefs of Police,
+            served on the York Region Crime Prevention Committee, and was
+            appointed by the Premier of Ontario to serve on the Hate Crimes
+            Community Working Group.
+          </p>
+          <p>
+            Bernie has served as Senior Vice President of Gemini Power
+            Corporation and CEO of the Paloma Foundation. In these capacities,
+            he worked in partnership with First Nations peoples towards
+            economic development and community self-reliance. Most recently
+            Bernie served as the Executive Director of the Mosaic Institute. He
+            played an instrumental role in expanding the Mosaic Institute as an
+            organization that provides a platform for innovative peace and
+            dialogues that bring different people together to learn, and act,
+            to end conflicts.
+          </p>
+          <p>
+            Bernie is a recipient of the 125th Anniversary of the Confederation
+            of Canada Medal, the Queen&rsquo;s Diamond Jubilee Medal, a Citation
+            of Honour from the Premier of Ontario for his anti-racist work, the
+            St John&rsquo;s Provincial Commendation of Merit, and the Zaionz
+            Award for Jewish Communal Service.
+          </p>
+        </div>
+      </article>
+
+      <hr class="bio-divider" aria-hidden="true" />
+
+      <!-- 4. Peter Meech — Writer
+           (Using PETER MEECH 1.png; PETER MEECH 2.png is an alternate on disk.) -->
+      <article class="bio-inner">
+        <div class="bio-photo-wrap">
+          <img class="bio-img" src="PETER%20MEECH%201.png" alt="Peter Meech — Writer" />
+          <p class="bio-photo-caption">Peter Meech</p>
+          <p class="bio-photo-role">Writer</p>
+        </div>
+
+        <div class="bio-text">
+          <p>
+            Peter Meech is an award-winning screenwriter, director, producer,
+            author, and playwright.
+          </p>
+          <p>
+            His debut novel, Billy (the Kid), launched at the Jaipur Literature
+            Festival, and his memoir, Mysteries of the Life Force: My
+            Apprenticeship with a Chi Kung Master, has been translated into
+            multiple languages. Both books are distributed by Simon &amp;
+            Schuster.
+          </p>
+          <p>
+            Peter wrote, directed, and produced the mystery thriller Around
+            Robin, starring Clementine Nicholson, Torrance Coombs, and Ann
+            Pirvu. The film won Best Mystery Film at the Hollywood Reel
+            Independent Film Festival and Best Cast Ensemble/Lead Actor at the
+            Julien Dubuque International Film Festival.
+          </p>
+          <p>
+            His television writing credits include HBO&rsquo;s The Adventures
+            of Tintin, CBC&rsquo;s Emily of New Moon, Disney&rsquo;s Ready or
+            Not, Masked Rider, VR Troopers, and Dracula: The Series. He has
+            also written and co-written award-winning television movies and
+            productions in Europe and Asia.
+          </p>
+          <p>
+            Among his international projects is Jenifa in Japan, produced with
+            Robbie Robertson and starring Takayuki Yamada and Odessa Rae. His
+            award-winning short film Winner, starring Kevin Farley and John
+            Farley, screened at festivals worldwide and was personally invited
+            by Michael Moore to the Traverse City Film Festival.
+          </p>
+          <p>
+            Most recently, Peter wrote Search Out the Land, a feature
+            documentary directed by Len Pearl.
+          </p>
+          <p>
+            Peter holds a Master&rsquo;s degree from Stanford University, where
+            he received a Stanford Nicholl Fellowship in screenwriting.
+          </p>
+        </div>
+      </article>
+
+      <hr class="bio-divider" aria-hidden="true" />
+
+      <!-- 5. Aaron Szimanski — Cinematographer -->
+      <article class="bio-inner">
+        <div class="bio-photo-wrap">
+          <img class="bio-img" src="AARON%20SZIMANSKI.png" alt="Aaron Szimanski — Cinematographer" />
+          <p class="bio-photo-caption">Aaron Szimanski</p>
+          <p class="bio-photo-role">Cinematographer</p>
+        </div>
+
+        <div class="bio-text">
+          <p>
+            Aaron has been a member of the International Cinematographers Guild
+            IATSE 667 for 25 years. He has worked on a range of projects such
+            as IMAX &mdash; Sudbury Science North, Amazon, Netflix, Sony, WB,
+            Maple Leaf Sports and Entertainment, Parks Canada, SportChek /
+            Canadian Tire, Discovery Channel Canada and National Geographic,
+            among others.
+          </p>
+          <p>
+            Over the past 15 years, much of Aaron&rsquo;s work has been for
+            projects airing on Discovery Channel (Mighty Ships, Mighty Planes,
+            Nerve Centre, Sci-Q, Heavy Rescue 401, Mega World, Daily Planet,
+            Made by Destruction) as well as History Channel (Battle Factory).
+            He has served as a principal cinematographer on many of these
+            productions and also works as an underwater cinematographer.
+          </p>
+          <p>
+            Aaron is a fully certified Diving Certification Board of Canada
+            (DCBC) Commercial Diver and can legally work on any production in
+            Canada to a depth of 100&prime;.
+          </p>
+        </div>
+      </article>
+
+      <!-- Ben & JR — arriving later -->
+      <div class="team-roster">
+        <h3 class="team-roster-heading">Arriving Later</h3>
+        <div class="team-grid team-grid--two">
+          <article class="team-card team-card--placeholder">
+            <div class="team-card-photo" aria-hidden="true"></div>
+            <p class="team-card-name">Ben</p>
+            <p class="team-card-role">Bio &amp; photo to come</p>
+          </article>
+          <article class="team-card team-card--placeholder">
+            <div class="team-card-photo" aria-hidden="true"></div>
+            <p class="team-card-name">JR</p>
+            <p class="team-card-role">Bio &amp; photo to come</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       GALLERY
+       ============================================================ -->
+  <section class="content-section is-hidden" id="gallery">
+    <div class="section-inner">
+      <span class="section-label">Gallery</span>
+      <h2 class="section-heading">Stills from Field &amp; Events</h2>
+
+      <div class="gallery-grid">
+        <img src="20_files_from_Production_Stills_for_Gallery_/1.jpg"  alt="Search Out the Land — Production still 1"  loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/2.jpg"  alt="Search Out the Land — Production still 2"  loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/3.jpg"  alt="Search Out the Land — Production still 3"  loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/4.jpg"  alt="Search Out the Land — Production still 4"  loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/5.png"  alt="Search Out the Land — Production still 5"  loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/6.jpg"  alt="Search Out the Land — Production still 6"  loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/7.png"  alt="Search Out the Land — Production still 7"  loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/8.jpg"  alt="Search Out the Land — Production still 8"  loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/9.jpg"  alt="Search Out the Land — Production still 9"  loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/10.jpg" alt="Search Out the Land — Production still 10" loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/11.PNG" alt="Search Out the Land — Production still 11" loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/12.png" alt="Search Out the Land — Production still 12" loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/13.png" alt="Search Out the Land — Production still 13" loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/14.png" alt="Search Out the Land — Production still 14" loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/16.jpg" alt="Search Out the Land — Production still 16" loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/17.jpg" alt="Search Out the Land — Production still 17" loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/18.jpg" alt="Search Out the Land — Production still 18" loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/19.jpg" alt="Search Out the Land — Production still 19" loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/20.jpg" alt="Search Out the Land — Production still 20" loading="lazy" />
+        <img src="20_files_from_Production_Stills_for_Gallery_/21.jpg" alt="Search Out the Land — Production still 21" loading="lazy" />
+      </div>
+
+      <div class="gallery-video-wrap">
+        <span class="gallery-video-label">From the Field</span>
+        <video
+          class="gallery-video"
+          controls
+          preload="metadata"
+          playsinline
+          poster=""
+        >
+          <source src="SOTL_Esther_DIVEImagery01%20%281%29.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SCREENINGS
+       ============================================================ -->
+  <section class="content-section content-section--alt is-hidden" id="screenings">
+    <div class="section-inner section-inner--narrow">
+      <span class="section-label">Screenings</span>
+      <h2 class="section-heading">Upcoming Screenings</h2>
+      <p class="coming-soon">Upcoming screening announcements coming soon.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MEDIA
+       ============================================================ -->
+  <section class="content-section is-hidden" id="media">
+    <div class="section-inner section-inner--narrow">
+      <span class="section-label">Media</span>
+      <h2 class="section-heading">Press &amp; Podcast</h2>
+      <p class="coming-soon">Press and podcast materials coming soon.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXTRAS
+       ============================================================ -->
+  <section class="content-section content-section--alt is-hidden" id="extras">
+    <div class="section-inner section-inner--narrow">
+      <span class="section-label">Extras</span>
+      <h2 class="section-heading">Behind the Scenes.</h2>
+      <p class="coming-soon">Bonus material and behind-the-scenes content coming soon.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+       ============================================================ -->
+  <section class="content-section is-hidden" id="contact">
+    <div class="section-inner section-inner--narrow">
+      <span class="section-label">Contact</span>
+      <h2 class="section-heading">Inquiries.</h2>
+    </div>
+
+    <div class="section-inner">
+      <div class="contact-grid">
+        <div class="contact-block">
+          <p class="contact-block-title">Press &amp; Media</p>
+          <p class="contact-org">Search Out the Land Film Group</p>
+          <a class="contact-email" href="mailto:Info@sotlfilm.com">
+            Info@sotlfilm.com
+          </a>
+        </div>
+
+        <div class="contact-divider" aria-hidden="true"></div>
+
+        <div class="contact-block">
+          <p class="contact-block-title">Screenings &amp; Sales</p>
+          <p class="contact-sub">Private Screenings &amp; Festivals:</p>
+          <p class="contact-name">Len Pearl</p>
+          <p class="contact-org">Historical Film Studios</p>
+          <a class="contact-email" href="mailto:Len@historicalfilmstudios.com">
+            Len@historicalfilmstudios.com
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="main-footer">
+    <p class="footer-film-title">Search Out the Land</p>
+    <p class="footer-studio">Historical Film Studios</p>
+
+    <ul class="social-links" aria-label="Social media">
+      <li>
+        <a href="#" class="social-link" aria-label="Twitter">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M22 12a10 10 0 1 0-11.563 9.876v-6.987H7.898V12h2.539V9.797c0-2.506 1.492-3.89 3.776-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.772-1.63 1.563V12h2.773l-.443 2.889h-2.33v6.987A10.003 10.003 0 0 0 22 12z"/>
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" ry="5"/>
+            <path d="M16 11.37a4 4 0 1 1-7.914 1.173A4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+      </li>
+    </ul>
+
+    <p>
+      &copy; 2026 Search Out the Land Film Group. All rights reserved.<br />
+      A Documentary Film by Len Pearl.
+    </p>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS — section router, sticky nav, mobile toggle
+       ============================================================ -->
+  <script>
+    (function () {
+      var nav      = document.getElementById('mainNav');
+      var toggle   = document.getElementById('navToggle');
+      var links    = document.getElementById('navLinks');
+      var hero     = document.getElementById('home');
+      var sections = document.querySelectorAll('.content-section');
+      var navAnchors = links.querySelectorAll('a[href^="#"]');
+
+      // Build a set of valid section ids (including 'home')
+      var validIds = { home: true };
+      sections.forEach(function (s) { if (s.id) validIds[s.id] = true; });
+
+      function showSection(id) {
+        if (!id || !validIds[id]) id = 'home';
+
+        if (id === 'home') {
+          hero.classList.remove('is-hidden');
+          sections.forEach(function (s) { s.classList.add('is-hidden'); });
+        } else {
+          hero.classList.add('is-hidden');
+          sections.forEach(function (s) {
+            s.classList.toggle('is-hidden', s.id !== id);
+          });
+        }
+
+        // Update active nav link
+        navAnchors.forEach(function (a) {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+
+        // Reset scroll so each section starts at top
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      }
+
+      function currentIdFromHash() {
+        return (location.hash || '#home').slice(1);
+      }
+
+      // Initial render
+      showSection(currentIdFromHash());
+
+      // React to hash changes (nav clicks, back/forward, manual edits)
+      window.addEventListener('hashchange', function () {
+        showSection(currentIdFromHash());
+      });
+
+      // Scroll-triggered nav shrink
+      function onScroll() {
+        if (window.scrollY > 40) nav.classList.add('scrolled');
+        else nav.classList.remove('scrolled');
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // --- Lightbox mobile menu ---
+      function setMenu(open) {
+        links.classList.toggle('open', open);
+        toggle.classList.toggle('open', open);
+        document.body.classList.toggle('menu-open', open);
+        toggle.setAttribute(
+          'aria-label',
+          open ? 'Close navigation' : 'Toggle navigation'
+        );
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+
+      toggle.addEventListener('click', function () {
+        setMenu(!links.classList.contains('open'));
+      });
+
+      // Close menu when any in-page nav anchor is tapped
+      document.querySelectorAll('.main-nav a[href^="#"]').forEach(function (a) {
+        a.addEventListener('click', function () {
+          if (links.classList.contains('open')) setMenu(false);
+        });
+      });
+
+      // Close on Escape
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && links.classList.contains('open')) {
+          setMenu(false);
+        }
+      });
+
+      // Close on resize above mobile breakpoint
+      window.addEventListener('resize', function () {
+        if (window.innerWidth > 1100 && links.classList.contains('open')) {
+          setMenu(false);
+        }
+      });
+
+      // --- Cinematic page transition for "Enter the Journey" ---
+      var overlay = document.getElementById('pageTransition');
+      var reduceMotion = window.matchMedia &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Arrival fade-in (e.g. coming back from journey.html)
+      var arriving = false;
+      try {
+        arriving = sessionStorage.getItem('sotl:transitionIn') === '1';
+        if (arriving) sessionStorage.removeItem('sotl:transitionIn');
+      } catch (_) {}
+
+      if (arriving && !reduceMotion) {
+        overlay.classList.add('is-active', 'is-entering');
+        document.body.classList.add('is-arriving');
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            overlay.classList.remove('is-entering');
+            overlay.classList.remove('is-active');
+            document.body.classList.remove('is-arriving');
+          });
+        });
+      }
+
+      document.querySelectorAll('a.hero-cta').forEach(function (cta) {
+        cta.addEventListener('click', function (e) {
+          var href = cta.getAttribute('href');
+          // Only intercept same-origin page navigation (not anchors or new tabs)
+          if (!href || href.charAt(0) === '#' || cta.target === '_blank' ||
+              e.metaKey || e.ctrlKey || e.shiftKey || reduceMotion) return;
+
+          e.preventDefault();
+          document.body.classList.add('is-transitioning');
+          overlay.classList.add('is-active');
+
+          // Wait for the fade-to-black, then navigate. Mark the next page
+          // via sessionStorage so it knows to fade IN from black.
+          try { sessionStorage.setItem('sotl:transitionIn', '1'); } catch (_) {}
+
+          setTimeout(function () { window.location.href = href; }, 850);
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>

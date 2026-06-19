@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Local Claude Code agent settings
+.claude/
+
+# Large video — exceeds GitHub's 100MB per-file limit.
+# Host on Vimeo / Cloudflare / etc. and update the <source> src.
+SOTL_Esther_DIVEImagery01 (1).mp4
