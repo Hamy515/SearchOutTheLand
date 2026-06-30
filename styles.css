@@ -980,6 +980,7 @@ body.is-arriving .main-nav {
 
 .gallery-video {
   width: 100%;
+  aspect-ratio: 16 / 9;
   display: block;
   border: 1px solid var(--border);
   border-radius: 3px;
