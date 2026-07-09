@@ -3,7 +3,7 @@
    Netflix / HBO Max documentary aesthetic — single-page site
    ============================================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;900&family=Inter:wght@200;300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;900&family=Inter:wght@200;300;400;500;600;700&family=Inter+Tight:wght@700;800;900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
 
 /* ============================================================
    Base / Reset
@@ -587,19 +587,20 @@ body.is-arriving .main-nav {
 
 .section-inner--narrow .section-label { justify-content: center; }
 
-/* Netflix-doc chapter heading: bold uppercase sans, off-white, tight tracking */
+/* Netflix-doc chapter heading: heavy uppercase display sans, off-white */
 .section-heading {
-  font-family: var(--font-sans);
-  font-size: clamp(2rem, 5vw, 3.75rem);
+  font-family: 'Inter Tight', 'Inter', 'Helvetica Neue', system-ui, sans-serif;
+  font-size: clamp(2.25rem, 5.5vw, 4.25rem);
   font-weight: 800;
   font-style: normal;
   text-transform: uppercase;
-  letter-spacing: -0.015em;
-  line-height: 0.98;
-  margin-bottom: 2.5rem;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+  margin-bottom: 2.75rem;
   padding-bottom: 0;
   position: relative;
-  color: #f2f2f2;
+  color: #f5f5f3;
+  text-wrap: balance;
   background: none;
   -webkit-background-clip: initial;
   background-clip: initial;
