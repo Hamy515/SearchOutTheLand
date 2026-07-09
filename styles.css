@@ -587,39 +587,27 @@ body.is-arriving .main-nav {
 
 .section-inner--narrow .section-label { justify-content: center; }
 
+/* Netflix-doc chapter heading: bold uppercase sans, off-white, tight tracking */
 .section-heading {
-  font-family: var(--font-display);
-  font-size: clamp(2.25rem, 4.2vw, 3.75rem);
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: 0.01em;
-  line-height: 1.08;
-  margin-bottom: 3rem;
-  padding-bottom: 1.5rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2rem, 5vw, 3.75rem);
+  font-weight: 800;
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: -0.015em;
+  line-height: 0.98;
+  margin-bottom: 2.5rem;
+  padding-bottom: 0;
   position: relative;
-  /* Subtle cream-to-gold wash so the headings echo the hero title */
-  background: linear-gradient(180deg, #fdf5dd 0%, #ede1bb 65%, #d4af6a 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: var(--white);  /* fallback for browsers without background-clip */
+  color: #f2f2f2;
+  background: none;
+  -webkit-background-clip: initial;
+  background-clip: initial;
+  -webkit-text-fill-color: initial;
 }
 
-.section-heading::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 80px;
-  height: 1px;
-  background: linear-gradient(90deg, var(--gold), transparent);
-}
-
-.section-inner--narrow .section-heading::after {
-  left: 50%;
-  transform: translateX(-50%);
-  background: linear-gradient(90deg, transparent, var(--gold), transparent);
-  width: 120px;
+.section-inner--narrow .section-heading {
+  text-align: center;
 }
 
 .coming-soon {
